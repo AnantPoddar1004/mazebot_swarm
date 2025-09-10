@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "microbit_v2.h": "c",
+        "array": "c",
+        "string": "c",
+        "string_view": "c",
+        "vector": "c",
+        "__locale": "c",
+        "locale": "c",
+        "addresses.h": "c",
+        "stdio.h": "c",
+        "sensor_tracking.h": "c"
+    }
+}
