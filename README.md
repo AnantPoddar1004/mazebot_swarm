@@ -1,6 +1,4 @@
-# Northwestern Micro:bit v2 Base
-
-Starter code for Northwestern course CE346 based on Micro:bit v2.
+# Micro:bit v2 Base
 
 This repository has applications and board initialization that connects to the
 build system provided by [nrf52x-base](https://github.com/lab11/nrf52x-base).
@@ -52,9 +50,7 @@ To build an application, use `make` inside of the application's directory.
 
 ## Getting print data
 
-The Micro:bit v2 prints information through a serial port at 38400 baud. You
-can connect with any serial terminal, but miniterm comes with pyserial and
-works pretty well for this.
+The Micro:bit v2 prints information through a serial port at 38400 baud.
 
 ```
 $ pyserial-miniterm /dev/ttyACM0 38400
