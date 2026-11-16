@@ -1,7 +1,7 @@
 # Demo provenance and cleanup history
 
-The course repository `CS346_Labs/s25-finalproject-mazebot_swarm` retains the
-original development history. Its June 10, 2025 commit `31c6610` is titled
+The original development repository retains the project history. Its
+June 10, 2025 commit `31c6610` is titled
 `working demo`. All 55 files in its controller and three numbered robot folders
 match the personal repository's original `21ea028` commit exactly.
 
@@ -29,7 +29,7 @@ system. Folder renames change generated binary names, not navigation behavior.
 The personal repository retains its original snapshot and separate cleanup
 commits for unused components, example relocation, build helpers, documentation,
 and MazeBot naming. These are cleanup revisions, not reconstructed historical
-versions. The course repository is left unchanged.
+versions. The original development repository is left unchanged.
 
 Use `git log --oneline` to inspect cleanup revisions and `git show <commit>` to
 review a revision. Useful solver and hardware experiments remain in

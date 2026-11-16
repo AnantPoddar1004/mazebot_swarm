@@ -37,7 +37,7 @@ serial logging, and the experimental status of MazeBot 2.
 ```text
 software/
   apps/              Project firmware: swarm controller and three robot variants
-  examples/          Preserved course exercises and development experiments
+  examples/          Hardware examples and development experiments
   boards/            Micro:bit v2 board support and radio configuration
   tools/             Build, clean, and OpenOCD programming helpers
   nrf52x-base/       External build system and Nordic SDKs (Git submodule)
@@ -59,9 +59,8 @@ Use [the setup guide](docs/setup.md) for tool requirements and programming steps
 Physical robot operation and calibration require the hardware; a successful build
 alone does not verify navigation.
 
-## Credits
+## Dependencies
 
-Originally developed from the Northwestern CE346 Micro:bit v2 course starter
-code. Board initialization and application builds use
+Board initialization and application builds use
 [nrf52x-base](https://github.com/lab11/nrf52x-base). Third-party dependencies
 retain their own licensing terms.

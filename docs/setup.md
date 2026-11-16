@@ -6,7 +6,7 @@ Install Git, Make, Python 3, pyserial, an `arm-none-eabi` GCC toolchain, and
 OpenOCD. The target is the **Micro:bit v2 / nRF52833**, using Nordic SDK 16
 and the IEEE 802.15.4 board configuration.
 
-The original course setup uses these package commands:
+Install the build and programming tools with these package commands:
 
 ```sh
 # macOS (Homebrew)

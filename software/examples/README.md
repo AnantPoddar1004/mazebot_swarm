@@ -1,6 +1,6 @@
-# Course examples and development experiments
+# Hardware examples and development experiments
 
-These applications are preserved from the CE346 starter kit and project
+These applications cover peripheral bring-up, hardware checks, and project
 experiments. The main MazeBot firmware is in [../apps](../apps).
 
 Each example keeps its original source and build configuration. Build an example
