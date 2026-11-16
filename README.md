@@ -1,9 +1,9 @@
 # MazeBot Swarm
 
 Embedded C firmware for a maze exploration project using Micro:bit v2 boards
-and Cutebot robots. Robots follow a black line, report intersection sensor
+and MazeBot swarm robots. Robots follow a black line, report intersection sensor
 readings over IEEE 802.15.4, and execute navigation commands from a separate
-control-center board.
+swarm controller board.
 
 Two explorers use complementary left-first and right-first strategies. A third
 robot variant is included for route replay experiments. **Route recording and
@@ -14,14 +14,29 @@ complete shared-map or shortest-path solver.
 
 - [Build, flash, and run](docs/setup.md)
 - [Architecture, radio protocol, and current limitations](docs/architecture.md)
-- [Control-center firmware](software/apps/control_center)
-- [Robot 0](software/apps/cutebot_line_following_0), [robot 1](software/apps/cutebot_line_following_1), and [robot 2](software/apps/cutebot_line_following_2)
+- [Original demo evidence and version history](docs/history.md)
+- [Swarm controller firmware](software/apps/swarm_controller)
+- [Robot 0](software/apps/mazebot_0), [robot 1](software/apps/mazebot_1), and [robot 2](software/apps/mazebot_2)
+
+## Quick commands
+
+```sh
+make help
+make mazebot-0          # Also mazebot-1, mazebot-2, swarm-controller
+make flash-0            # Also flash-1, flash-2, flash-controller
+make ports
+make logs PORT=/dev/cu.usbmodemXXXX ROLE=mazebot-0
+```
+
+Connect only the intended board when flashing. Firmware starts after reset.
+See the [programming and startup guide](docs/setup.md) for all four boards,
+serial logging, and the experimental status of MazeBot 2.
 
 ## Repository layout
 
 ```text
 software/
-  apps/              Project firmware: control center and three robot variants
+  apps/              Project firmware: swarm controller and three robot variants
   examples/          Preserved course exercises and development experiments
   boards/            Micro:bit v2 board support and radio configuration
   tools/             Build, clean, and OpenOCD programming helpers
@@ -36,8 +51,8 @@ continue to work. Earlier exercises are preserved in
 
 ## Hardware
 
-- One Micro:bit v2 for the control center
-- Micro:bit v2 boards mounted on Cutebot robot chassis
+- One Micro:bit v2 for the swarm controller
+- Micro:bit v2 boards mounted on MazeBot robot chassis (original Cutebot hardware)
 - Two onboard line sensors plus two external analog IR sensors per robot
 
 Use [the setup guide](docs/setup.md) for tool requirements and programming steps.

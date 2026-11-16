@@ -7,7 +7,7 @@ flowchart LR
     IR[Four IR sensors] --> Robot[Robot line-following loop]
     Robot -->|Intersection report| Control[Control center]
     Control -->|Direction reply| Robot
-    Robot --> Motors[Cutebot motors]
+    Robot --> Motors[MazeBot motors]
     Button[Board button: robots 0 and 1] -->|Completion report| Control
 ```
 
@@ -26,7 +26,7 @@ selects a right turn, although the robot code also has a two-right-turn command.
 | --- | --- |
 | Robot `main.c` | Hardware initialization, radio address, navigation loop |
 | `movement.c` | Line following, turns, intersection reports, radio callback |
-| `motor_driver.c` | Cutebot I²C motor commands |
+| `motor_driver.c` | MazeBot I²C motor commands |
 | `sensor_tracking.c` | Digital and analog IR sampling |
 | `buttonPressed.c` | Manual completion input on explorers |
 | `addresses.c` | Extended addresses for robots and control center |
