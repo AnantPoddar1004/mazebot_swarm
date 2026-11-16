@@ -12,6 +12,7 @@ complete shared-map or shortest-path solver.
 
 ## Start here
 
+- [How it works: turns, maze exploration, and radio](docs/how-it-works.md)
 - [Build, flash, and run](docs/setup.md)
 - [Architecture, radio protocol, and current limitations](docs/architecture.md)
 - [Original demo evidence and version history](docs/history.md)
