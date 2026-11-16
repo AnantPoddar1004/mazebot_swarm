@@ -1,4 +1,4 @@
-# MazeBot control center
+# MazeBot swarm controller
 
 Flash this application onto a separate Micro:bit v2. It receives intersection
 reports from robots on IEEE 802.15.4 channel 12 and replies with a turn command.

@@ -2,3 +2,6 @@
 _build/
 *.swp
 .gdbinit
+
+/logs/
+__pycache__/
