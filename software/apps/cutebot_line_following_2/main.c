@@ -12,7 +12,6 @@
 #include "app_timer.h"
 #include "nrf_delay.h"
 #include "nrfx_saadc.h"
-#include "sonar.h"
 
 #include "microbit_v2.h"
 
@@ -20,7 +19,6 @@
 #include "motor_driver.h"
 #include "sensor_tracking.h"
 #include "movement.h"
-#include "radio_transmitting.h"
 #include "nrf.h"
 #include "nrf_802154.h"
 #include "addresses.h"
@@ -33,8 +31,6 @@ int main(void) {
   printf("gpio initialized\n");
   adc_init();
   printf("adc initialized\n");
-  sonar_init();
-  printf("sonar initialized\n");
 
   // int id = 0; //TODO change the id
   uint8_t cutebot_id = 2;
@@ -67,11 +63,6 @@ int main(void) {
     printf("Entered main loop\n");
     sensors = get_ir_values();
 
-    // if (obstacle_detected()) {
-    //   stop();
-    //   nrf_delay_ms(500);
-    //   continue;
-    // }
 
     if (sensors.left == 0 || sensors.right == 0 || (sensors.left_middle == 1 && sensors.right_middle == 1)) {
       stop(); 
