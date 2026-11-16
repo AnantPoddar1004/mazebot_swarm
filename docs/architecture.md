@@ -52,7 +52,7 @@ sequenceDiagram
     R->>C: Retry request n
     C->>C: Look up cached command
     C->>R: Reply n: same direction
-    R->>R: Advance request number; execute direction
+    R->>R: Advance request number and execute direction
 ```
 
 ### Request, wait, retry
